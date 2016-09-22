@@ -1,6 +1,5 @@
-Welcome to the LeetcodeInJava wiki!  
-
-[设计模式](http://gof.quanke.name/)  
+### 了解常见的设计模式
+* [设计模式](http://gof.quanke.name/)  
 
 **重点关注原理及实现**  
 
