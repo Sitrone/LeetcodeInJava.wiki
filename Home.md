@@ -1,1 +1,1 @@
-Welcome to the LeetcodeInJava wiki!
+Welcome to the Java related wiki!
